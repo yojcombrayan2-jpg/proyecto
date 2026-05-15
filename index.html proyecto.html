@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- ========================================
+         SECCIÓN HEAD - CONFIGURACIÓN DEL DOCUMENTO
+         ======================================== 
+         
+         Esta sección contiene la configuración inicial del documento HTML.
+         Aquí se definen metadatos, charset, viewport y se enlazan archivos
+         externos como CSS. No se ve en la página, solo configura el documento.
+    -->
+    
+    <!-- Especifica la codificación de caracteres UTF-8 para soportar caracteres especiales -->
+    <meta charset="UTF-8">
+    
+    <!-- Viewport: Hace que el sitio sea responsive en dispositivos móviles -->
+    <!-- width=device-width: Usa el ancho del dispositivo -->
+    <!-- initial-scale=1.0: Escala inicial del 100% -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título de la pestaña del navegador -->
+    <title>FitHub - Plataforma de Entrenamiento Fitness</title>
+    
+    <!-- Enlace a la hoja de estilos CSS externa -->
+    <!-- rel="stylesheet": Indica que es una hoja de estilos -->
+    <!-- href="styles.css": Ruta del archivo CSS -->
+    
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <!-- ========================================
+         NAVBAR / MENÚ DE NAVEGACIÓN
+         ======================================== 
+         
+         Esta es la barra de navegación que aparece en la parte superior.
+         Contiene el logo de la marca y los enlaces del menú principal.
+         El "sticky" en CSS hace que se quede fijo en la parte superior
+         cuando haces scroll.
+         
+         Estructura:
+         - Logo de la marca (FitHub)
+         - Menú de navegación con 5 secciones principales
+    -->
+    <nav class="navbar">
+        <!-- Contenedor centrado con ancho máximo de 1200px -->
+        <div class="container">
+            <!-- Logo / Marca de la empresa -->
+            <div class="nav-brand">FitHub</div>
+            
+            <!-- Menú de navegación principal -->
+            <!-- Lista sin ordenar (ul) con links a diferentes secciones -->
+            <!-- Cada link tiene un "href" que apunta a un id en la página -->
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#ejercicios">Ejercicios</a></li>
+                <li><a href="#rutinas">Rutinas</a></li>
+                <li><a href="#consejos">Consejos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         SECCIÓN HERO / PORTADA PRINCIPAL
+         ======================================== 
+         
+         Esta es la primera sección visible después del navbar.
+         "Hero" es un término de diseño web que significa la sección principal
+         y más grande de una página, con contenido llamativo.
+         
+         Estructura:
+         - Título principal grande
+         - Descripción breve
+         - Botón de acción (CTA - Call To Action)
+         - Imagen ilustrativa
+         
+         El id="inicio" permite que el menú enlace a esta sección.
+    -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            
+            <!-- PARTE 1: CONTENIDO DE TEXTO DEL HERO -->
+            <div class="hero-content">
+                <!-- Título principal con gran tamaño -->
+                <h1>Transforma Tu Cuerpo</h1>
+                
+                <!-- Subtítulo descriptivo -->
+                <p>Entrenamientos efectivos diseñados para ti</p>
+                
+                <!-- Botón de acción primario - Llama la atención del usuario -->
+                <button class="btn btn-primary">Comenzar Ahora</button>
+            </div>
+            
+            <!-- PARTE 2: IMAGEN DEL HERO -->
+            <!-- Muestra una imagen representativa del tema de fitness -->
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=500&fit=crop" 
+                     alt="Entrenamiento">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN DE EJERCICIOS
+         ======================================== 
+         
+         Esta sección muestra una galería de ejercicios individuales.
+         Cada ejercicio está en una "tarjeta" que contiene:
+         - Imagen del ejercicio
+         - Nombre del ejercicio
+         - Nivel de dificultad
+         - Músculos trabajados
+         - Descripción
+         - Detalles de series y repeticiones
+         
+         Se usa un sistema de GRID CSS que distribuye los elementos
+         automáticamente en filas de 3 columnas (se adapta a pantallas pequeñas).
+         
+         El id="ejercicios" permite que el menú enlace a esta sección.
+    -->
+    <section class="ejercicios" id="ejercicios">
+        <div class="container">
+            
+            <!-- Título de la sección con línea decorativa -->
+            <h2 class="section-title">Ejercicios Destacados</h2>
+            
+            <!-- GRID DE EJERCICIOS -->
+            <!-- Contiene múltiples tarjetas de ejercicios -->
+            <div class="ejercicios-grid">
+                
+                <!-- ===========================
+                     EJERCICIO 1: FLEXIONES
+                     =========================== -->
+                <div class="ejercicio-card">
+                    <!-- Contenedor de imagen -->
+                    <div class="ejercicio-img">
+                        <!-- Imagen del ejercicio -->
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=300&fit=crop" 
+                             alt="Flexiones">
+                    </div>
+                    
+                    <!-- Contenedor de información -->
+                    <div class="ejercicio-info">
+                        <!-- Nombre del ejercicio -->
+                        <h3>Flexiones</h3>
+                        
+                        <!-- Meta información: dificultad y músculos trabajados -->
+                        <div class="ejercicio-meta">
+                            <!-- Badge de dificultad -->
+                            <span class="dificultad">Principiante</span>
+                            <!-- Badge de músculos -->
+                            <span class="musculos">Pecho, Brazos</span>
+                        </div>
+                        
+                        <!-- Descripción completa del ejercicio -->
+                        <p class="ejercicio-desc">
+                            Las flexiones son un ejercicio clásico que fortalece el pecho, 
+                            los hombros y los tríceps. No requieren equipo y son perfectas 
+                            para comenzar.
+                        </p>
+                        
+                        <!-- Detalles técnicos del ejercicio -->
+                        <div class="ejercicio-detalles">
+                            <span>⏱️ 3 series x 15 reps</span>
+                            <span>💪 Peso corporal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===========================
+                     EJERCICIO 2: SENTADILLAS
+                     =========================== -->
+                <div class="ejercicio-card">
+                    <div class="ejercicio-img">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop" 
+                             alt="Sentadillas">
+                    </div>
+                    <div class="ejercicio-info">
+                        <h3>Sentadillas</h3>
+                        <div class="ejercicio-meta">
+                            <span class="dificultad">Intermedio</span>
+                            <span class="musculos">Piernas, Glúteos</span>
+                        </div>
+                        <p class="ejercicio-desc">
+                            Las sentadillas trabajan los músculos de las piernas, fortalecen 
+                            el core y mejoran la resistencia cardiovascular de forma efectiva.
+                        </p>
+                        <div class="ejercicio-detalles">
+                            <span>⏱️ 3 series x 20 reps</span>
+                            <span>💪 Peso corporal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===========================
+                     EJERCICIO 3: ABDOMINALES
+                     =========================== -->
+                <div class="ejercicio-card">
+                    <div class="ejercicio-img">
+                        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=400&h=300&fit=crop" 
+                             alt="Abdominales">
+                    </div>
+                    <div class="ejercicio-info">
+                        <h3>Abdominales</h3>
+                        <div class="ejercicio-meta">
+                            <span class="dificultad">Principiante</span>
+                            <span class="musculos">Core, Abdomen</span>
+                        </div>
+                        <p class="ejercicio-desc">
+                            Fortalece tu core y abdominales con este ejercicio fundamental. 
+                            Mejora tu postura y estabilidad en otros movimientos.
+                        </p>
+                        <div class="ejercicio-detalles">
+                            <span>⏱️ 3 series x 25 reps</span>
+                            <span>💪 Peso corporal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===========================
+                     EJERCICIO 4: BURPEES
+                     =========================== -->
+                <div class="ejercicio-card">
+                    <div class="ejercicio-img">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25ddfcbf42d?w=400&h=300&fit=crop" 
+                             alt="Cardio">
+                    </div>
+                    <div class="ejercicio-info">
+                        <h3>Burpees</h3>
+                        <div class="ejercicio-meta">
+                            <span class="dificultad">Avanzado</span>
+                            <span class="musculos">Cardio, Cuerpo Completo</span>
+                        </div>
+                        <p class="ejercicio-desc">
+                            Ejercicio de alta intensidad que combina fuerza y cardio. 
+                            Quema calorías rápidamente y trabaja todo el cuerpo.
+                        </p>
+                        <div class="ejercicio-detalles">
+                            <span>⏱️ 3 series x 10 reps</span>
+                            <span>💪 Peso corporal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===========================
+                     EJERCICIO 5: SENTADILLA BÚLGARA
+                     =========================== -->
+                <div class="ejercicio-card">
+                    <div class="ejercicio-img">
+                        <img src="https://images.unsplash.com/photo-1534368541112-8eafb308a69d?w=400&h=300&fit=crop" 
+                             alt="Sentadilla búlgara">
+                    </div>
+                    <div class="ejercicio-info">
+                        <h3>Sentadilla Búlgara</h3>
+                        <div class="ejercicio-meta">
+                            <span class="dificultad">Intermedio</span>
+                            <span class="musculos">Piernas, Equilibrio</span>
+                        </div>
+                        <p class="ejercicio-desc">
+                            Ejercicio unilateral que fortalece las piernas y mejora el equilibrio. 
+                            Ideal para corregir desbalances musculares.
+                        </p>
+                        <div class="ejercicio-detalles">
+                            <span>⏱️ 3 series x 12 reps</span>
+                            <span>💪 Banco, peso corporal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===========================
+                     EJERCICIO 6: YOGA
+                     =========================== -->
+                <div class="ejercicio-card">
+                    <div class="ejercicio-img">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&h=300&fit=crop" 
+                             alt="Yoga">
+                    </div>
+                    <div class="ejercicio-info">
+                        <h3>Yoga</h3>
+                        <div class="ejercicio-meta">
+                            <span class="dificultad">Principiante</span>
+                            <span class="musculos">Flexibilidad, Mente</span>
+                        </div>
+                        <p class="ejercicio-desc">
+                            Mejora tu flexibilidad, balance y salud mental. El yoga es perfecto 
+                            para recuperación y reducción de estrés.
+                        </p>
+                        <div class="ejercicio-detalles">
+                            <span>⏱️ 30-60 minutos</span>
+                            <span>💪 Mat de yoga</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- FIN DEL GRID DE EJERCICIOS -->
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN DE RUTINAS DE ENTRENAMIENTO
+         ======================================== 
+         
+         Esta sección muestra planes de entrenamiento completos por niveles.
+         Hay 3 rutinas:
+         1. Principiante: 3 días a la semana
+         2. Intermedio: 4 días a la semana
+         3. Avanzado: 5 días a la semana
+         
+         Cada rutina contiene:
+         - Nombre del nivel
+         - Frecuencia semanal
+         - Desglose por días
+         - Ejercicios específicos con series y repeticiones
+         - Botón para ver detalles
+         
+         El id="rutinas" permite que el menú enlace a esta sección.
+    -->
+    <section class="rutinas" id="rutinas">
+        <div class="container">
+            
+            <!-- Título de la sección -->
+            <h2 class="section-title">Rutinas de Entrenamiento</h2>
+            
+            <!-- GRID DE RUTINAS -->
+            <!-- Contiene 3 tarjetas de rutinas por nivel -->
+            <div class="rutinas-grid">
+                
+                <!-- ===========================
+                     RUTINA 1: PRINCIPIANTE
+                     =========================== -->
+                <div class="rutina-card">
+                    <!-- ENCABEZADO DE LA RUTINA -->
+                    <div class="rutina-header">
+                        <!-- Nombre del nivel -->
+                        <h3>Principiante</h3>
+                        <!-- Badge que indica la frecuencia -->
+                        <span class="duracion">3 días/semana</span>
+                    </div>
+                    
+                    <!-- CONTENIDO DE LA RUTINA -->
+                    <div class="rutina-contenido">
+                        
+                        <!-- DÍA 1: CUERPO COMPLETO -->
+                        <h4>Día 1: Cuerpo Completo</h4>
+                        <ul>
+                            <li>Flexiones: 3x10</li>
+                            <li>Sentadillas: 3x15</li>
+                            <li>Abdominales: 3x20</li>
+                        </ul>
+                        
+                        <!-- DÍA 2: DESCANSO ACTIVO -->
+                        <h4>Día 2: Descanso activo</h4>
+                        <ul>
+                            <li>Yoga: 30 min</li>
+                            <li>Estiramientos: 15 min</li>
+                        </ul>
+                        
+                        <!-- DÍA 3: CARDIO Y FUERZA -->
+                        <h4>Día 3: Cardio y Fuerza</h4>
+                        <ul>
+                            <li>Burpees: 3x8</li>
+                            <li>Saltos: 3x15</li>
+                            <li>Flexiones: 3x12</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Botón para ver más detalles -->
+                    <button class="btn btn-secondary">Ver Rutina Completa</button>
+                </div>
+
+                <!-- ===========================
+                     RUTINA 2: INTERMEDIO
+                     =========================== -->
+                <div class="rutina-card">
+                    <div class="rutina-header">
+                        <h3>Intermedio</h3>
+                        <span class="duracion">4 días/semana</span>
+                    </div>
+                    <div class="rutina-contenido">
+                        
+                        <!-- DÍA 1: PUSH (EMPUJE) -->
+                        <h4>Día 1: Push (Empuje)</h4>
+                        <ul>
+                            <li>Flexiones: 4x12</li>
+                            <li>Fondos: 3x10</li>
+                            <li>Burpees: 3x10</li>
+                        </ul>
+                        
+                        <!-- DÍA 2: PULL (TRACCIÓN) -->
+                        <h4>Día 2: Pull (Tracción)</h4>
+                        <ul>
+                            <li>Dominadas: 4x8</li>
+                            <li>Remo invertido: 3x10</li>
+                        </ul>
+                        
+                        <!-- DÍA 3: PIERNAS -->
+                        <h4>Día 3: Piernas</h4>
+                        <ul>
+                            <li>Sentadillas: 4x15</li>
+                            <li>Estocadas: 3x12</li>
+                        </ul>
+                        
+                        <!-- DÍA 4: CARDIO HIIT -->
+                        <h4>Día 4: Cardio HIIT</h4>
+                        <ul>
+                            <li>Burpees: 30 seg</li>
+                            <li>Descanso: 30 seg</li>
+                            <li>Repetir 10 veces</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary">Ver Rutina Completa</button>
+                </div>
+
+                <!-- ===========================
+                     RUTINA 3: AVANZADO
+                     =========================== -->
+                <div class="rutina-card">
+                    <div class="rutina-header">
+                        <h3>Avanzado</h3>
+                        <span class="duracion">5 días/semana</span>
+                    </div>
+                    <div class="rutina-contenido">
+                        
+                        <!-- DÍA 1: PECHO Y TRÍCEPS -->
+                        <h4>Día 1: Pecho y Tríceps</h4>
+                        <ul>
+                            <li>Flexiones variadas: 4x15</li>
+                            <li>Fondos: 4x12</li>
+                            <li>Burpees: 3x10</li>
+                        </ul>
+                        
+                        <!-- DÍA 2: ESPALDA Y BÍCEPS -->
+                        <h4>Día 2: Espalda y Bíceps</h4>
+                        <ul>
+                            <li>Dominadas: 5x8</li>
+                            <li>Remo: 4x10</li>
+                        </ul>
+                        
+                        <!-- DÍA 3: PIERNAS INTENSO -->
+                        <h4>Día 3: Piernas Intenso</h4>
+                        <ul>
+                            <li>Sentadillas: 5x12</li>
+                            <li>Sentadilla búlgara: 4x10</li>
+                        </ul>
+                        
+                        <!-- DÍAS 4-5: HIIT Y CARDIO -->
+                        <h4>Día 4-5: HIIT y Cardio</h4>
+                        <ul>
+                            <li>Entrenamientos de alta intensidad</li>
+                            <li>Variedad de ejercicios explosivos</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary">Ver Rutina Completa</button>
+                </div>
+
+            </div>
+            <!-- FIN DEL GRID DE RUTINAS -->
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN DE CONSEJOS FITNESS
+         ======================================== 
+         
+         Esta sección muestra 6 consejos importantes para el fitness.
+         Cada consejo incluye:
+         - Un emoji/ícono
+         - Título del consejo
+         - Descripción breve
+         
+         Los consejos cubren:
+         1. Hidratación
+         2. Nutrición
+         3. Descanso
+         4. Consistencia
+         5. Metas claras
+         6. Monitoreo del progreso
+         
+         El id="consejos" permite que el menú enlace a esta sección.
+    -->
+    <section class="consejos" id="consejos">
+        <div class="container">
+            
+            <!-- Título de la sección -->
+            <h2 class="section-title">Consejos Fitness</h2>
+            
+            <!-- GRID DE CONSEJOS -->
+            <!-- Contiene 6 items de consejos -->
+            <div class="consejos-grid">
+                
+                <!-- CONSEJO 1: HIDRATACIÓN -->
+                <div class="consejo-item">
+                    <!-- Emoji que representa hidratación -->
+                    <div class="consejo-icono">💧</div>
+                    <!-- Título del consejo -->
+                    <h3>Hidratación</h3>
+                    <!-- Descripción completa -->
+                    <p>Bebe al menos 2-3 litros de agua diarios. La hidratación es crucial 
+                       para el rendimiento y la recuperación muscular.</p>
+                </div>
+
+                <!-- CONSEJO 2: NUTRICIÓN -->
+                <div class="consejo-item">
+                    <div class="consejo-icono">🍎</div>
+                    <h3>Nutrición</h3>
+                    <p>Come proteína, carbohidratos complejos y grasas saludables. 
+                       La nutrición es 70% del éxito en el fitness.</p>
+                </div>
+
+                <!-- CONSEJO 3: DESCANSO -->
+                <div class="consejo-item">
+                    <div class="consejo-icono">😴</div>
+                    <h3>Descanso</h3>
+                    <p>Duerme 7-9 horas diarias. El descanso es cuando tu cuerpo se recupera 
+                       y crece muscularmente.</p>
+                </div>
+
+                <!-- CONSEJO 4: CONSISTENCIA -->
+                <div class="consejo-item">
+                    <div class="consejo-icono">📅</div>
+                    <h3>Consistencia</h3>
+                    <p>Entrena 3-5 veces por semana regularmente. La consistencia es más importante 
+                       que la intensidad ocasional.</p>
+                </div>
+
+                <!-- CONSEJO 5: METAS CLARAS -->
+                <div class="consejo-item">
+                    <div class="consejo-icono">🎯</div>
+                    <h3>Metas Claras</h3>
+                    <p>Establece objetivos SMART (específicos, medibles, alcanzables). 
+                       Esto te mantendrá motivado y enfocado.</p>
+                </div>
+
+                <!-- CONSEJO 6: MONITOREO -->
+                <div class="consejo-item">
+                    <div class="consejo-icono">📊</div>
+                    <h3>Monitoreo</h3>
+                    <p>Registra tus entrenamientos y peso. Medir el progreso te ayuda 
+                       a ajustar tu rutina según resultados.</p>
+                </div>
+
+            </div>
+            <!-- FIN DEL GRID DE CONSEJOS -->
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECCIÓN DE CONTACTO
+         ======================================== 
+         
+         Esta sección permite a los usuarios contactar con la empresa.
+         Se divide en 2 partes:
+         
+         1. INFORMACIÓN DE CONTACTO (izquierda)
+            - Email
+            - Teléfono
+            - Dirección
+            - Horario
+         
+         2. FORMULARIO DE CONTACTO (derecha)
+            - Campos para nombre, email, asunto
+            - Campo para escribir un mensaje
+            - Botón de envío
+         
+         El id="contacto" permite que el menú enlace a esta sección.
+    -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            
+            <!-- Título de la sección -->
+            <h2 class="section-title">Contacta con Nosotros</h2>
+            
+            <!-- WRAPPER QUE CONTIENE INFORMACIÓN Y FORMULARIO -->
+            <div class="contacto-wrapper">
+                
+                <!-- PARTE 1: INFORMACIÓN DE CONTACTO -->
+                <div class="contacto-info">
+                    <!-- Título de esta sección -->
+                    <h3>Información de Contacto</h3>
+                    
+                    <!-- ITEM 1: EMAIL -->
+                    <div class="info-item">
+                        <!-- Ícono del tipo de información -->
+                        <span class="icono">📧</span>
+                        <div>
+                            <!-- Etiqueta identificadora -->
+                            <p class="label">Email</p>
+                            <!-- El dato específico -->
+                            <p>info@fithub.com</p>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 2: TELÉFONO -->
+                    <div class="info-item">
+                        <span class="icono">📱</span>
+                        <div>
+                            <p class="label">Teléfono</p>
+                            <p>+57 315 123 4567</p>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 3: DIRECCIÓN -->
+                    <div class="info-item">
+                        <span class="icono">📍</span>
+                        <div>
+                            <p class="label">Dirección</p>
+                            <p>Bogotá, Colombia</p>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 4: HORARIO -->
+                    <div class="info-item">
+                        <span class="icono">⏰</span>
+                        <div>
+                            <p class="label">Horario</p>
+                            <p>Lun - Vie: 9AM - 6PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PARTE 2: FORMULARIO DE CONTACTO -->
+                <!-- Etiqueta <form> para envío de datos -->
+                <form class="contacto-form">
+                    
+                    <!-- CAMPO 1: NOMBRE -->
+                    <div class="form-group">
+                        <!-- Etiqueta asociada al input -->
+                        <label for="nombre">Nombre</label>
+                        <!-- Input de tipo texto para el nombre -->
+                        <input type="text" 
+                               id="nombre" 
+                               name="nombre" 
+                               placeholder="Tu nombre completo" 
+                               required>
+                    </div>
+
+                    <!-- CAMPO 2: EMAIL -->
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <!-- Input de tipo email (valida formato de email) -->
+                        <input type="email" 
+                               id="email" 
+                               name="email" 
+                               placeholder="tu@email.com" 
+                               required>
+                    </div>
+
+                    <!-- CAMPO 3: ASUNTO -->
+                    <div class="form-group">
+                        <label for="asunto">Asunto</label>
+                        <!-- Input de tipo texto para el asunto -->
+                        <input type="text" 
+                               id="asunto" 
+                               name="asunto" 
+                               placeholder="Asunto del mensaje" 
+                               required>
+                    </div>
+
+                    <!-- CAMPO 4: MENSAJE -->
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <!-- Textarea para mensajes largos (5 filas de alto) -->
+                        <textarea id="mensaje" 
+                                  name="mensaje" 
+                                  rows="5" 
+                                  placeholder="Tu mensaje aquí..." 
+                                  required></textarea>
+                    </div>
+
+                    <!-- BOTÓN ENVIAR -->
+                    <!-- type="submit" envía el formulario -->
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+            <!-- FIN DEL CONTACTO WRAPPER -->
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER / PIE DE PÁGINA
+         ======================================== 
+         
+         Esta es la última sección de la página.
+         Típicamente contiene:
+         - Enlaces adicionales
+         - Información legal
+         - Redes sociales
+         - Copyright
+         
+         El footer aparece en todas las páginas y es importante
+         para la navegación y accesibilidad.
+    -->
+    <footer class="footer">
+        <div class="container">
+            
+            <!-- CONTENIDO PRINCIPAL DEL FOOTER -->
+            <div class="footer-content">
+                
+                <!-- SECCIÓN 1: SOBRE LA EMPRESA -->
+                <div class="footer-section">
+                    <!-- Nombre de la empresa -->
+                    <h4>FitHub</h4>
+                    <!-- Descripción breve -->
+                    <p>Tu plataforma de entrenamiento fitness gratuita y profesional.</p>
+                </div>
+
+                <!-- SECCIÓN 2: ENLACES PRINCIPALES -->
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <!-- Lista de links a secciones principales -->
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#ejercicios">Ejercicios</a></li>
+                        <li><a href="#rutinas">Rutinas</a></li>
+                        <li><a href="#consejos">Consejos</a></li>
+                    </ul>
+                </div>
+
+                <!-- SECCIÓN 3: INFORMACIÓN LEGAL -->
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <!-- Enlaces a documentos legales -->
+                    <ul>
+                        <li><a href="#">Términos de Servicio</a></li>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+
+                <!-- SECCIÓN 4: REDES SOCIALES -->
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <!-- Links a redes sociales -->
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <!-- FIN DEL CONTENIDO DEL FOOTER -->
+
+            <!-- SECCIÓN DE COPYRIGHT -->
+            <!-- Información legal de derechos de autor -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 FitHub. Todos los derechos reservados. 
+                   Proyecto escolar desarrollado por estudiante de 17 años.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
